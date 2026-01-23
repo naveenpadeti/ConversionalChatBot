@@ -1,0 +1,16 @@
+2026-01-20 14:42:38.644777
+You: hi
+Bot: Top responses:
+1. Hello! How can I help you? (Score: 0.61)
+2. I can chat, understand emotions, and retrieve relevant answers. (Score: 0.45)
+3. I'm doing well. How about you? (Score: 0.24)
+
+
+2026-01-20 14:42:38.647778
+You: 
+Bot: Top responses:
+1. Goodbye! Take care. (Score: 0.00)
+2. I can chat, understand emotions, and retrieve relevant answers. (Score: 0.00)
+3. I'm really sorry you're feeling this way. I'm here for you. (Score: 0.00)
+
+
