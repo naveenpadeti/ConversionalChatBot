@@ -23,7 +23,9 @@ KNOWN_LOCATIONS = [
     "san francisco",
     "hyderabad",
     "delhi",
-    "mumbai"
+    "mumbai",
+    "Vijayawada",
+    "Tirupati"
 ]
 
 # ---------- DATE HANDLING ----------
